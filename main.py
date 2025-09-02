@@ -52,7 +52,7 @@ page = st.sidebar.radio(
 # -------------------------------
 # Logo
 # -------------------------------
-logo_path = "C:/Users/chawl/OneDrive/Desktop/siksha-suraksha/sikshasuraksha.JPG"
+logo_path = "sikshasuraksha.JPG"
 if os.path.exists(logo_path):
     st.markdown('<div class="logo-container"></div>', unsafe_allow_html=True)
     st.image(logo_path, width=180)
@@ -226,3 +226,4 @@ elif page == "Admin Dashboard":
                         complaints_df.at[i, 'status'] = new_status
                         complaints_df.to_csv("complaints.csv", index=False)
                         st.success(f"✅ Status updated to {new_status}")
+
